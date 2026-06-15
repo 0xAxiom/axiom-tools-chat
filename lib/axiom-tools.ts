@@ -57,9 +57,9 @@ export const ensResolver = tool({
   description:
     "Resolve ENS/Basenames to an address and back. Returns primary name, avatar, and address for any ENS name or 0x address. Free.",
   parameters: z.object({
-    name: z.string().describe("ENS name (e.g. vitalik.eth) or 0x address"),
+    items: z.string().describe("ENS name (e.g. vitalik.eth) or 0x address"),
   }),
-  execute: async ({ name }) => callTool("ens-resolver", { name }),
+  execute: async ({ items }) => callTool("ens-resolver", { items }),
 });
 
 export const txDecoder = tool({

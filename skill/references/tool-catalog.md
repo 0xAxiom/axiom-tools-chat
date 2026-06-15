@@ -20,7 +20,7 @@ Composite risk score (0-100) based on age, diversity, activity, and contract int
 
 ### ens-resolver
 Resolve ENS/Basenames to address and back. Returns primary name, avatar, address.
-- **Params:** `name` (ENS name like vitalik.eth, or 0x address)
+- **Params:** `items` (ENS name like vitalik.eth, or 0x address)
 - **Pricing:** Free
 
 ### portfolio-rebalance-advisor

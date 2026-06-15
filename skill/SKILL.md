@@ -46,7 +46,7 @@ See `references/tool-catalog.md` for the full list of all 32 tools with descript
 | Wallet Profile | `wallet-profile` | `address` | Paid |
 | Token Info | `token-info` | `token` | Paid |
 | Token Safety | `token-safety` | `token` | Paid |
-| ENS Resolver | `ens-resolver` | `name` | Free |
+| ENS Resolver | `ens-resolver` | `items` | Free |
 | TX Decoder | `tx-decoder` | `hash` | Free |
 | Gas Oracle | `gas-oracle` | (none) | Paid |
 | Collection Stats | `collection-stats` | `collection` | Paid |
@@ -69,7 +69,7 @@ GET https://www.clawbots.org/api/tools/token-info?token=0xf3Ce5d55ee2e4bAb31e40C
 
 **ENS resolve:**
 ```
-GET https://www.clawbots.org/api/tools/ens-resolver?name=vitalik.eth
+GET https://www.clawbots.org/api/tools/ens-resolver?items=vitalik.eth
 ```
 
 **Decode transaction:**
